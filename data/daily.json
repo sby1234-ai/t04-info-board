@@ -929,6 +929,16 @@
       "source_observed_at": "2026-12-12T00:02:32.000Z",
       "fetched_at": "2026-12-12T14:41:13.019Z",
       "timezone": "Asia/Seoul"
+    },
+    {
+      "date": "2026-12-13",
+      "value": 1325.551385,
+      "unit": "KRW per 1 USD",
+      "source_url": "https://open.er-api.com/v6/latest/USD",
+      "source_name": "exchangerate-api.com (open.er-api.com, no API key)",
+      "source_observed_at": "2026-12-13T00:02:32.000Z",
+      "fetched_at": "2026-12-13T13:13:54.312Z",
+      "timezone": "Asia/Seoul"
     }
   ]
 }
