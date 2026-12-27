@@ -1,13 +1,13 @@
 {
   "lastGood": {
-    "value": 1335.39271,
+    "value": 1335.207967,
     "unit": "KRW per 1 USD",
     "source_url": "https://open.er-api.com/v6/latest/USD",
     "source_name": "exchangerate-api.com (open.er-api.com, no API key)",
-    "source_observed_at": "2026-12-26T00:02:31.000Z",
-    "fetched_at": "2026-12-26T05:41:36.696Z",
+    "source_observed_at": "2026-12-27T00:02:31.000Z",
+    "fetched_at": "2026-12-27T05:30:55.212Z",
     "timezone": "Asia/Seoul"
   },
   "lastError": null,
-  "lastCheckedAt": "2026-12-26T05:41:36.696Z"
+  "lastCheckedAt": "2026-12-27T05:30:55.212Z"
 }
